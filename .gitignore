@@ -24,3 +24,12 @@ __pycache__/
 # OS files
 .DS_Store
 Thumbs.db
+
+# --- multi-agent-trio 擴充層 ---
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+.venv/
+reports/*.log

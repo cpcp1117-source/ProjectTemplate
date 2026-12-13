@@ -186,3 +186,7 @@ python -X utf8 -m unittest discover -s tests -v
 
 目前狀態：**Round 10 Pending Codex Verification** — Round 10 修復完成，等待 Codex 獨立執行測試套件後方可宣告通過。
 詳見 [Round 10 Report](tasks/reports/TEMPLATE-001-round10.md)。
+
+## 選用擴充層
+
+另有「Claude 主控 + Codex + Antigravity」三 agent 模式，見 [docs/multi-agent-trio/README.md](docs/multi-agent-trio/README.md)（與上述預設流程並存，不覆蓋）。

@@ -1,0 +1,21 @@
+# Discord 非機密設定範本。複製成 config/discord.toml 後，把下列佔位值換成自己伺服器的 ID。
+# ID 不是機密；Bot token 放 .env（DISCORD_<Bot>_BOT_TOKEN）。
+
+[guild]
+id = "<GUILD_ID>"            # 你的 Discord 伺服器
+
+[channels]
+progress = "<CHANNEL_ID>"    # 進度報告頻道（--target progress）
+results  = "<CHANNEL_ID>"    # 成果展示頻道（--target results）
+
+[forum]
+id = "<FORUM_CHANNEL_ID>"    # 知識論壇
+
+# 論壇討論串：key 是 --target thread:<key> 使用的名稱，可自行增減
+[threads]
+topic_a = "<THREAD_ID>"
+topic_b = "<THREAD_ID>"
+
+[sync]
+output_dir = "knowledge/discord"
+default_bot = "Kearsarge"    # 同步（讀取）預設使用的 Bot
